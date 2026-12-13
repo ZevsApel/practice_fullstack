@@ -1,0 +1,123 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #252b33;
+  background: linear-gradient(135deg, #e9eef2, #f7f8f9);
+}
+
+.counter {
+  width: 100%;
+  max-width: 390px;
+  padding: 28px 26px 22px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #cfd6dc;
+  border-radius: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 29px;
+  font-weight: 600;
+}
+
+.description {
+  margin: 10px 0 22px;
+  color: #626b74;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.counter-value {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 5px;
+  font-size: 58px;
+  font-weight: 700;
+  transition: background-color 0.15s ease;
+}
+
+/* Цвета окна результата заданы в условии практической работы. */
+.value--positive {
+  background: #ffe66b;
+  color: #473b00;
+}
+
+.value--negative {
+  background: #8ed6a2;
+  color: #123d20;
+}
+
+.value--zero {
+  background: #e98989;
+  color: #501717;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.counter-button {
+  width: 66px;
+  height: 48px;
+  border: 1px solid #315d86;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #b3cfe7, #11304d);
+  color: #fff;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.counter-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5c87ad, #345f87);
+}
+
+.counter-button:focus-visible {
+  outline: 2px solid #172f45;
+  outline-offset: 3px;
+}
+
+.counter-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.counter-message {
+  min-height: 20px;
+  margin: 16px 0 0;
+  color: #9a2929;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.range-note {
+  margin: 5px 0 0;
+  color: #78818a;
+  font-size: 12px;
+}
+
+@media (max-width: 420px) {
+  .counter {
+    padding: 24px 18px 20px;
+  }
+}

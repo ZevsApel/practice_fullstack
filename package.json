@@ -1,0 +1,9 @@
+{
+  "name": "study-practice-fullstack",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:javascript": "node --test case2_counter/tests/*.test.mjs case4_calculator/tests/*.test.mjs",
+    "test:python": "python -m unittest discover -s case1_date_styler/tests -v"
+  }
+}
